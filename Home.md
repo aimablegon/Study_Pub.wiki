@@ -20,7 +20,7 @@
 * [[git 명령어 정리]]
 * [[git ignore]]
 * [[git과 github 연동]]
-* [[github desktop]
+* [[github desktop]]
 
 ## Html
 
