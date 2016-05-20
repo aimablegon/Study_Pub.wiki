@@ -19,6 +19,7 @@
 * 2.password = 비밀번호 형식으로 텍스트가 비공개 된다.
 
 * 3.radio = 단일 선택버튼 (여러가지 중에 하나만 선택한다.)
+> 같은 name을 사용해야 한다.
 
 * 4.ckeckbox = 다중 선택버튼 (여러가지 중에 여러개 선택한다.)
 
@@ -32,9 +33,37 @@
 
 * 8.file = (파일을 올릴 수 있는) 파일 또는 선택 및 업로드 할 때 사용
 > 브라우저마다 다르기 때문에 value를 넣어서 사용한다.
+>> `<input type="file" />` = 이건 디자인을 못바꾼다.
 
 > 5번-8번은 전부 버튼식 (name을 넣어 줄 필요가 없다.)
 > 1번-4번과 6번은 잘 사용하지만 5번은 그냥 버튼태그나 에이태그를 더 많이 사용한다.
 
 ###그 밖에 자주 사용
-* label 
+
+* `<label for=""></label>` = inoput에 대한 제목을 쓴다.
+
+* fieldset = input 안에 필수로 들어간다. (입력창을 사용할 때 이것으로 감싼다.
+> fieldset > legend 꼭 같이 사용한다.
+
+* legend = 부제목
+
+* input 안에 아이디를 붙여주는 역할
+> ````<label for="userId"> 아이디</label>
+ <input type="text"  id= userId/>````
+>> label과 input(id)을 연동시켜주어서 '아이디'라는 글씨와 input상자가 연동이 된다. (아이디 누르면 커서가 input 상자로 옮겨진다.)
+
+>장애인 관련된 접근성 사용시 사용하기 위해 필히 사용하자!!!!!!
+
+* placeholder = 입력창 안에 글씨 써있는 상태
+> `<label for="userId" /> <input type="text" id="userId" name=""  placeholder="아이디"/></label>`
+>> But 호환성이 좋지 않다.(html 5에서 만들어진 브라우저에서만 구동가능 => 결국 JavaScript로 사용한다.)
+
+### 개발자 영역
+
+* form = 전체 폼
+> `<form action="URL" method="전송방법">`
+> 개발쪽 재발양식에서 사용하는 태그, 개발자 쪽에서 디자인과 관련해서 사용한다.
+
+
+
+
