@@ -42,13 +42,13 @@
 * [[문서구조]]
 
 * [[리스트]]
-> [[ul>li]], [[ol>li]], [[dl>dt>dd]]
+> ul>li, ol>li, dl>dt>dd
 
 * [[입력]]
-> [[input]]
+> input
 
 * [[테이블]]
-> [[table]]
+> table >  
 
 ### Tag
 * [[태그의 종류]]
