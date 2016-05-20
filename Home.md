@@ -49,7 +49,7 @@
 >> fieldset > legend > label > input
 
 * [[테이블]]
-> table > caption[>colgroup>col] > (thead[>tr>th]) > tbody[>tr>td] > (tfoot[>tr>td]) 
+> table > caption [>colgroup>col] > (thead [>tr>th]) > tbody [>tr>td] > (tfoot [>tr>td]) 
 >> `<table border="" width="" summary="">`
 
 ### Tag
