@@ -1,4 +1,4 @@
-####문서기본구조
+####[[문서기본구조]]
 
 ````
 <!DOCTYPE html>
@@ -29,7 +29,7 @@
 
 
 
-####제목
+####[[제목]]
 * http://www.w3schools.com/html/html_headings.asp 
 
 * h1~ h6
@@ -43,7 +43,7 @@
     <h6>title</h6>
 
 
-####문법
+####[[문법]]
 * http://www.w3schools.com/html/html_elements.asp
 
 * 엘리먼트= 요소 
@@ -55,7 +55,7 @@
 > `<input /> 이렇게 닫아 줘야 한다.
 
 
-####속성
+####[[속성]]
 * http://www.w3schools.com/html/html_attributes.asp
 
 * 속성은 값을 이야기 한다.
@@ -64,7 +64,7 @@
 >>> `<input type="text" size="40"/>`
 
 
-####문서구조
+####[[문서구조]]
 * http://www.w3schools.com/html/html_basic.asp
 
 * <html lang="en"> → lang="en" →언어 설정(en=영어/ko=한글)
