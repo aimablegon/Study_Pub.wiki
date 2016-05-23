@@ -28,21 +28,6 @@
 
 * [[기본 class]] 
 
-* [[문법]]
-> 요소, [[빈요소]]
-
-* [[문서구조]]
-
-* [[리스트]]
-> ul>li, ol>li, dl>dt>dd
-
-* [[입력]]
-> `<input type="text"/"password"/"radio"/"checkbox"/"button"/"submit"/"reset"/"file" />`
->> fieldset > legend > label > input
-
-* [[테이블]]
-> table > caption [>colgroup>col] > (thead [>tr>th]) > tbody [>tr>td] > (tfoot [>tr>td]) 
->> `<table border="" width="" summary="">`
 
 ### Tag
 * [[태그의 종류]]
