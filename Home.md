@@ -11,7 +11,7 @@
 * [[emmet 설치방법]]
 * [[emmet 사용방법]]
 * [[theme 변경방법]]
-
+* [[atom에서 git사용하기]]
 
 
 ## git
