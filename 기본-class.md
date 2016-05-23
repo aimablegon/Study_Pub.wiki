@@ -56,6 +56,8 @@
 
 
 ####속성
+* http://www.w3schools.com/html/html_attributes.asp
+
 * 속성은 값을 이야기 한다.
 > `<input 속성= "값" />`
 >>속성안에 속성을 더 넣을 수 있다.
@@ -73,25 +75,34 @@
 
 
 ####[[단락]]
+*http://www.w3schools.com/html/html_paragraphs.asp
+
 * 오남용 하지 않도록 조심해야 한다.
 > p태그 대신 br태그 쓰지 않도록 한다.
 
 * 단락을 만들때, 장문의 글을 이용할 때 사용한다.
 
+
 #### [[입력]]
-*> `<input type="text"/"password"/"radio"/"checkbox"/"button"/"submit"/"reset"/"file" />`
->> fieldset > legend > label > input
+* http://www.w3schools.com/TAGS/att_input_type.asp
+
+* `<input type="text"/"password"/"radio"/"checkbox"/"button"/"submit"/"reset"/"file" />`
+> fieldset > legend > label > input
 
 
 
 ####[[리스트]]
-> ul>li, ol>li, dl>dt>dd
+* http://www.w3schools.com/html/html_lists.asp
+
+* ul>li, ol>li, dl>dt>dd
 
 
 
 ####[[테이블]]
-> table > caption [>colgroup>col] > (thead [>tr>th]) > tbody [>tr>td] > (tfoot [>tr>td]) 
->> `<table border="" width="" summary="">`
+*http://www.w3schools.com/html/html_tables.asp
+
+* table > caption [>colgroup>col] > (thead [>tr>th]) > tbody [>tr>td] > (tfoot [>tr>td]) 
+> `<table border="" width="" summary="">`
 
 
 ###
