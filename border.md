@@ -22,4 +22,5 @@
 >> 이진법으로 사용되어진다.
 
 * ex) border-width:TOPpx RIGHTpx BOTTOMpx LEFTpx; 순서로 사용한다.
+
 > 시계방향으로 쓴다.
