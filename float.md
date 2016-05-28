@@ -21,8 +21,11 @@
         </p>
 ````
 
+
+
 * float의 속성
 1. left= 왼쪽 공중에 띄운다.
+
 2. right= 오른쪽 공중에 띄운다.
 
 * float는 overflow와 width auto/height auto의 개념이 있어야 한다.
