@@ -52,5 +52,6 @@
 * [[overflow]]
 * [[float]]
 * [[layout]]
+* [[clear]]
 * [[selector]]
 * [[animation]]
