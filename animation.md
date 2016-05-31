@@ -1,4 +1,4 @@
-* www.animate.css= 애니메이션 넘버 받을수 있는 곳
+* www.animate.css = 애니메이션 넘버 받을수 있는 곳
 
 * transition 
 1. transition:1s; = 1초동안 바뀌는 과정
