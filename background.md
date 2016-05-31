@@ -49,3 +49,15 @@
 #####백그라운드 영역에서 이미지 안보일때
 1. 영역선택이 잘 되어있는지 확인(img링크)
 2. 영역설정이 잘 되어있는지 확인(width값)
+
+
+
+######*background color는 
+``
+.mainBgColor {background-color:#F00 !important;}
+.subBgColor {background-color:#F00 !important;}
+``
+/*캐스캐이딩때문에*/
+
+> 속성값으로 안쓰고 아이디로 쓰면 아이디는 한 페이지 밖에 쓸수 없기 때문에 클라스로 주는 것이다. 클라스로 주어도 캐스캐이딩에서 밀려나기 때문에 imporant를 준다.
+>> 이럴때 important 사용하는거.
