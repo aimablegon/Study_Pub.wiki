@@ -58,4 +58,4 @@
 * [[position]]
 * [[display]]
 * [[font]]
-
+* [[vertical]]
