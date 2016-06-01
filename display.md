@@ -37,6 +37,14 @@ li{list-style:none;}
 
 
 
+* ie css 핵
+> ie css 핵이라고 구글에 검색해봐.
+
+
+
+
+
+
 
 
 
