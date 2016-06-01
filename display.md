@@ -15,13 +15,14 @@
 >>> 이거 때문에 float쓰는거 많이 줄었다고 샘이 말씀하심.
 
 4. list-item = 대표태그 ul/ ol/ li/ dl/ dt/ dd
-> ````  li{list-style:none;}
+> ````  
+li{list-style:none;}
     li{display:block; list-style:disc;}
     /*이렇게 쓰면 disc가 안나옴
     그래서 
     li{display:list-item; list-style:disc;}
-    로 사용한다.*/
-````
+    로 사용한다.*/ ````
+
 5. table = 대표태그 table
 > table-cell을 여러개 할 땐, table로 감싸준다.
 
