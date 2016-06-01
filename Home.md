@@ -56,3 +56,6 @@
 * [[selector]]
 * [[animation]]
 * [[position]]
+* [[display]]
+* [[font]]
+
