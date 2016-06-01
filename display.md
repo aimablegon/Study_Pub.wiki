@@ -22,16 +22,17 @@
     li{display:list-item; list-style:disc;}
     로 사용한다.*/
 ````
-
 5. table = 대표태그 table
 > table-cell을 여러개 할 땐, table로 감싸준다.
 
 6. table-cell = 대표태그 th/ td
 > 테이블의 칸을 만든다.
+>> vertical과 관련있다.
 >>> 한 영역이 다른 영역을 침범하지 않고 사용가능하다.
 >>>> 단독으로 사용가능하다.
 
-[[vertical]] 은 6번과 관련있다.
+
+
 
 
 
